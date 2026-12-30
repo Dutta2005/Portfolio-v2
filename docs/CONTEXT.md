@@ -1,6 +1,18 @@
 # Raj Dutta portfolio: continuation context
 
-Last updated: 2026-11-11 (Asia/Calcutta).
+Last updated: 2026-12-30 (Asia/Kolkata).
+
+## Latest update: InterviewSurge experience handoff (2026-12-30)
+
+- Updated the AI Engineer Intern period to **September–December 2026** and removed
+  the current-role flag.
+- Expanded the three portfolio bullets to cover BetterClaw/MCP/LLM automation;
+  Nuwtonic, NeuronWriter, GSC, GA4, and Sheets for SEO/GEO and AI-citation work;
+  Next.js UX/product improvements; A-Leads/LeadOcean lead enrichment; and weekly
+  Node.js blog automation aligned with Sanity publishing and Nuwtonic checks.
+- Validation: build and lint were not run through the GitHub file-edit connector;
+  check the pull request's CI results before merging.
+- Remaining questions: none for this content update.
 
 ## Current status and user direction
 
@@ -173,10 +185,11 @@ in the small top header.
 
 ## Confirmed content
 
-- InterviewSurge: **AI Engineer Intern, September 2026–Present**, supplied by Raj.
-  Responsibilities: AI-powered features, intelligent agents, automated workflows,
-  UI/UX and functionality improvements, AI-driven marketing, SEO, GEO, and content
-  automation. This is the current role and appears first.
+- InterviewSurge: **AI Engineer Intern, September–December 2026**, supplied by Raj.
+  Responsibilities: agentic AI and MCP automation; SEO/GEO operations, AI-citation
+  analysis, and technical/on-page optimization; Next.js UX/product improvements;
+  lead-generation/enrichment workflows; and weekly Node.js blog automation aligned
+  with Sanity publishing and Nuwtonic checks. The role has ended and appears first.
 - **Neuxa Global must remain removed.**
 - DeepDuoFoundation (Feb–Apr 2026) and JGEC Winter of Code (Feb–Mar 2026) were
   retained from the original repository. Plain descriptions replace poetic filler.

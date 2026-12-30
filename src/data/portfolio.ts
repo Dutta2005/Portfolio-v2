@@ -50,13 +50,12 @@ export const experiences: Experience[] = [
   {
     role: "AI Engineer Intern",
     company: "InterviewSurge",
-    period: "Sep 2026 – Present",
-    current: true,
-    category: "AI & product engineering",
+    period: "Sep 2026 – Dec 2026",
+    category: "AI, SEO/GEO & product engineering",
     bullets: [
-      "Develop AI-powered features, intelligent agents, and automated workflows across the product.",
-      "Refine UI/UX and improve product functionality through hands-on product engineering.",
-      "Contribute to product growth through AI-driven marketing, SEO, GEO, and content automation.",
+      "Built agentic AI workflows with BetterClaw, MCP integrations, and LLM-powered tools to automate SEO/GEO audits, content generation, optimization, and reporting.",
+      "Managed SEO/GEO growth operations with Nuwtonic, NeuronWriter, Google Search Console, GA4, and Sheets, analyzing search performance, AI citations, and technical/on-page opportunities.",
+      "Contributed to product engineering and GTM: refined Next.js UX/UI, built A-Leads/LeadOcean lead-enrichment workflows, and developed Node.js automation for weekly blogs while preserving Sanity publishing and Nuwtonic checks.",
     ],
   },
   {
